@@ -1,21 +1,16 @@
-# Portafolio JS
+# Portafolio JS  
 
-Selección de ejercicios y mini‑apps en JavaScript para mostrar variedad de habilidades: POO, manipulación del DOM, promesas/async, consumo de APIs con `fetch` y un proyecto modular con Vite + Sass. Los originales siguen intactos en sus carpetas de origen.
+Este repositorio recopila una serie de ejercicios y mini‑aplicaciones en JavaScript que estoy desarrollando para practicar distintos conceptos: programación orientada a objetos, manipulación del DOM, manejo de promesas/async, consumo de APIs con `fetch` y pequeñas aplicaciones montadas con Vite y Sass.  
 
-- `oop/`  
-  - `class_carrito.js`: carrito de compras con campos privados, métodos estáticos y cálculos con `reduce`.  
-  - `class_auto.js`: máquina de estados simple con validaciones para encender, apagar y controlar velocidad.
-- `dom_memoria/adivinar_parejas/`  
-  Juego de memoria con drag & drop. Usa `dataset`, control de estados y verificación de victoria. Abrir `index.html` directo en el navegador.
-- `promesas_chain/ir_gym.*`  
-  Flujo de promesas encadenadas con manejo de errores y renderizado dinámico en el DOM. Abrir `ir_gym.html`.
-- `fetch_crud_dummyjson/`  
-  Mini CRUD contra `https://dummyjson.com/carts` usando `fetch`, módulos ES y actualizaciones dinámicas del DOM. Estructura Vite sin `node_modules`.  
-  - Instalar y correr: `npm install` y `npm run dev` dentro de esta carpeta.
-- `adivinar_colores/`  
-  Variante del juego de memoria montada en Vite + Sass. Módulos (`main.js`, `logicaJuego.js`, `colores.js`) y un sistema de estilos componible.  
-  - Instalar y correr: `npm install` y `npm run dev` dentro de esta carpeta.
+## Carpetas  
 
-Notas:
-- No se copiaron dependencias (`node_modules`) para mantener el tamaño bajo. Ejecuta `npm install` en los proyectos Vite antes de probarlos.
-- El archivo `fetch_crud_dummyjson/src/update.js` está presente como punto de partida para la ruta `PUT/PATCH` si quieres expandir el CRUD.
+- **oop**: contiene clases de ejemplo, como `class_carrito.js` (un carrito de compras con métodos estáticos y uso de `reduce`) y `class_auto.js` (una máquina de estados para arrancar y detener un automóvil).  
+- **dom_memoria/adivinar_parejas**: juego de memoria con arrastrar y soltar. Usa atributos `dataset` para controlar el estado y verificar la victoria. Abre `index.html` en tu navegador para jugar.  
+- **promesas_chain**: ejemplos de cadenas de promesas con manejo de errores y renderizado dinámico. Incluye `ir_gym.html` y `ir_gym.js`.  
+- **fetch_crud_dummyjson**: mini CRUD que consume la API de [DummyJSON](https://dummyjson.com/carts) usando `fetch` y módulos ES. El proyecto tiene estructura Vite (sin `node_modules`). Ejecuta `npm install` y luego `npm run dev` dentro de esta carpeta para probarlo.  
+- **adivinar_colores**: variante del juego de memoria implementada con Vite y Sass. Los módulos (`main.js`, `logicaJuego.js`, `colores.js`) y un sistema de estilos componible están en `src/`. Para ejecutarla, ve a la carpeta y ejecuta `npm install` seguido de `npm run dev`.  
+
+## Notas  
+
+- Las carpetas que usan Vite (`fetch_crud_dummyjson` y `adivinar_colores`) no incluyen la carpeta `node_modules`. Asegúrate de ejecutar `npm install` antes de iniciar.  
+- El archivo `fetch_crud_dummyjson/src/update.js` se incluye como punto de partida para implementar operaciones `PUT`/`PATCH` si decides ampliar el CRUD. 
